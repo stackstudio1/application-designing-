@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CallQueue</string>
+    <string name="permission_call_rationale">CallQueue needs Phone Call permission to initiate calls using your physical company SIM.</string>
+    <string name="permission_phone_state_rationale">CallQueue needs Phone State permission to detect when your call ends and show the call result screen.</string>
+    <string name="permission_notification_rationale">CallQueue uses notifications to alert you when scheduled customer callbacks are due.</string>
+</resources>
